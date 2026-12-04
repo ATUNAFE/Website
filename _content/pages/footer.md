@@ -8,7 +8,7 @@ magister:
 rp:
   name: "Inês Martin Soares"
   phone: "936 262 274"
-email: "tunafe@fe.up.pt"
+email: "tunafe@fe.up.pt / tunafemininaengenharia@gmail.com"
 address: "Tunafe, Faculdade de Engenharia,\n Rua Dr. Roberto Frias, s/n 4200-465\n Porto – Portugal"
 socialMedia:
   instagram: "https://www.instagram.com/tunafe"
